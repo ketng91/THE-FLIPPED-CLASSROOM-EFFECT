@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bài đọc song ngữ</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background-color: #ffd6ba;
+  padding: 15px;
+  color: #7a4e3e;
+}
+
+.header-left {
+  position: absolute;
+  left: 15px;
+}
+
+.header-left a {
+  text-decoration: none;
+  color: #7a4e3e;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.header-left a:hover {
+  color: #ff6b6b;
+}
+
+.header-center {
+  font-size: 28px;
+  text-align: center;
+  padding: 0 120px; /* chừa chỗ cho Home */
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+body {
+  font-family: Arial;
+  background-color: #fff8f0;
+  margin: 0;
+  text-align: center;
+}
+
+/* HEADER */
+header {
+  background-color: #ffd6ba;
+  padding: 15px;
+  color: #7a4e3e;
+}
+
+.header-center {
+  font-size: 28px;
+}
+
+/* BUTTON */
+.controls {
+  margin: 20px;
+}
+
+button {
+  padding: 10px 16px;
+  margin: 5px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #a0e7e5;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #ffb3ba;
+}
+
+/* CONTENT */
+.container {
+  width: 80%;
+  margin: auto;
+  text-align: left;
+  font-size: 22px;
+}
+
+.pair {
+  margin-bottom: 12px;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.pair.active {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transform: scale(1.02);
+}
+
+.speaker-icon{
+  float:right;
+  cursor:pointer;
+  color:#4a7c59;
+  margin-left:10px;
+}
+
+.speaker-icon:hover{
+  color:#ff6b6b;
+}
+
+/* EN */
+.en {
+  background: #d8f3dc;
+  padding: 12px;
+}
+
+/* VI */
+.vi {
+  background: #e3fdfd;
+  padding: 12px;
+  font-style: italic;
+  display: none;
+}
+
+/* footer */
+footer {
+  margin-top: 30px;
+  padding: 20px;
+  background: #fff0e1;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+
+  header{
+    padding: 12px 10px;
+  }
+
+  .header-left{
+    left: 10px;
+    top: 12px;
+  }
+
+  .header-left a{
+    font-size: 16px;
+  }
+
+  .header-center{
+    font-size: 18px;
+    line-height: 1.4;
+    padding: 0 70px; /* tránh đè vào Home */
+    white-space: normal;
+    word-break: break-word;
+  }
+
+  .container{
+    width: 95%;
+    font-size: 18px;
+  }
+
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="header-left">
+    <a href="https://ketng91.github.io/khoathpt_Docsongngutubaihoc/">
+      <i class="fa-solid fa-house"></i> Home
+    </a>
+  </div>
+
+  <div class="header-center">
+    THE FLIPPED CLASSROOM EFFECT
+  </div>
+</header>
+
+<div class="controls">
+  <button onclick="autoPlay()">▶ Auto đọc</button>
+  <button onclick="stopAuto()">⏹ Dừng</button>
+
+<button onclick="toggleAllVI()" id="toggleBtn">Hiện bản dịch</button>
+</div>
+
+<div class="container">
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">
+    THE FLIPPED CLASSROOM EFFECT
+  </div>
+  <div class="vi">
+    TÁC ĐỘNG CỦA MÔ HÌNH LỚP HỌC ĐẢO NGƯỢC
+  </div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">
+    In modern schools, a new teaching method called the "flipped classroom" is becoming very common.
+  </div>
+  <div class="vi">
+    Trong các trường học hiện đại, một phương pháp giảng dạy mới được gọi là "lớp học đảo ngược" đang trở nên rất phổ biến.
+  </div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">
+    In a traditional class, teachers use their time to give lectures, and students do exercises at home.
+  </div>
+  <div class="vi">
+    Trong một lớp học truyền thống, giáo viên dành thời gian để giảng bài và học sinh làm bài tập ở nhà.
+  </div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">
+    However, this new model reverses the process.
+  </div>
+  <div class="vi">
+    Tuy nhiên, mô hình mới này đảo ngược quá trình đó.
+  </div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">
+    Students must prepare for the lesson before they arrive at school, changing the way they acquire knowledge.
+  </div>
+  <div class="vi">
+    Học sinh phải chuẩn bị bài học trước khi đến trường, làm thay đổi cách các em tiếp thu kiến thức.
+  </div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">
+    Before class, teachers share short instructional videos or reading materials online.
+  </div>
+  <div class="vi">
+    Trước giờ học, giáo viên chia sẻ các video hướng dẫn ngắn hoặc tài liệu đọc trực tuyến.
+  </div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">
+    Students watch these lessons at home at their own pace, which allows them to pause or rewatch difficult parts.
+  </div>
+  <div class="vi">
+    Học sinh xem các bài học này ở nhà theo tốc độ riêng của mình, cho phép các em tạm dừng hoặc xem lại những phần khó.
+  </div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">
+    This preparation is essential because it ensures that everyone enters the classroom with a basic understanding of the topic, making the actual class time much more productive.
+  </div>
+  <div class="vi">
+    Sự chuẩn bị này rất cần thiết vì nó đảm bảo rằng mọi học sinh bước vào lớp đều có hiểu biết cơ bản về chủ đề, giúp thời gian học trên lớp trở nên hiệu quả hơn nhiều.
+  </div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">
+    When students arrive at school, the classroom turns into a place for active learning.
+  </div>
+  <div class="vi">
+    Khi học sinh đến trường, lớp học trở thành một không gian học tập chủ động.
+  </div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">
+    Instead of sitting quietly and listening to a long speech, students work in small groups to solve complex problems and complete creative projects.
+  </div>
+  <div class="vi">
+    Thay vì ngồi yên lặng nghe một bài giảng dài, học sinh làm việc theo nhóm nhỏ để giải quyết các vấn đề phức tạp và hoàn thành những dự án sáng tạo.
+  </div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">
+    Teachers do not just stand at the front; they move around the room to guide discussions and support individuals who need extra help.
+  </div>
+  <div class="vi">
+    Giáo viên không chỉ đứng ở phía trước lớp mà còn di chuyển quanh phòng để hướng dẫn thảo luận và hỗ trợ những học sinh cần thêm sự giúp đỡ.
+  </div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">
+    Although this method has many benefits, it also faces some challenges.
+  </div>
+  <div class="vi">
+    Mặc dù phương pháp này mang lại nhiều lợi ích, nó cũng gặp phải một số thách thức.
+  </div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">
+    The biggest problem is that it requires a lot of self-discipline from learners.
+  </div>
+  <div class="vi">
+    Vấn đề lớn nhất là nó đòi hỏi người học phải có tính tự giác cao.
+  </div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">
+    If a student forgets to view the materials at home, they will feel completely lost during class activities.
+  </div>
+  <div class="vi">
+    Nếu một học sinh quên xem tài liệu ở nhà, em ấy sẽ cảm thấy hoàn toàn bối rối trong các hoạt động trên lớp.
+  </div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">
+    However, experts believe that with proper guidance, this independent learning style helps young people develop important life skills for the future.
+  </div>
+  <div class="vi">
+    Tuy nhiên, các chuyên gia tin rằng với sự hướng dẫn phù hợp, phong cách học tập độc lập này giúp giới trẻ phát triển những kỹ năng sống quan trọng cho tương lai.
+  </div>
+</div>
+
+</div>
+<footer>© Lớp Anh thầy Kết</footer>
+
+<script>
+let showAll = false;
+
+function toggleAllVI() {
+  const viList = document.querySelectorAll('.vi');
+  const btn = document.getElementById('toggleBtn');
+
+  showAll = !showAll;
+
+  viList.forEach(v => {
+    v.style.display = showAll ? 'block' : 'none';
+  });
+
+  btn.innerText = showAll ? 'Ẩn bản dịch' : 'Hiện bản dịch';
+}
+
+/* ===== TOGGLE DỊCH TỪNG CÂU ===== */
+function toggleVI(el) {
+  const vi = el.querySelector('.vi');
+  vi.style.display = (vi.style.display === 'block') ? 'none' : 'block';
+}
+
+/* ===== SPEECH ===== */
+function speak(text){
+
+  speechSynthesis.cancel();
+
+  const utter =
+    new SpeechSynthesisUtterance(text);
+
+  utter.lang = "en-US";
+  utter.rate = 0.9;
+  utter.pitch = 1.1;
+  utter.volume = 1;
+
+  const voices = speechSynthesis.getVoices();
+
+  const femaleVoice =
+      voices.find(v => v.name.includes("Jenny")) ||
+      voices.find(v => v.name.includes("Aria")) ||
+      voices.find(v => v.name.includes("Zira")) ||
+      voices.find(v => v.name.includes("Samantha")) ||
+      voices.find(v => v.name.includes("Google UK English Female")) ||
+      voices.find(v => v.lang === "en-US");
+
+  if(femaleVoice){
+      utter.voice = femaleVoice;
+  }
+
+  speechSynthesis.speak(utter);
+}
+/* DOUBLE CLICK ĐỂ NGHE */
+document.querySelectorAll('.pair').forEach(pair => {
+  pair.addEventListener('dblclick', () => {
+    const text = pair.querySelector('.en').innerText;
+    speechSynthesis.cancel();
+    speak(text);
+  });
+});
+
+/* ===== AUTO ĐỌC ===== */
+let index = 0;
+let autoReading = false;
+
+function autoPlay() {
+
+  const pairs = document.querySelectorAll('.pair');
+
+  speechSynthesis.cancel();
+
+  autoReading = true;
+  index = 0;
+
+  readNext();
+
+  function readNext() {
+
+    if (!autoReading || index >= pairs.length) {
+      autoReading = false;
+      return;
+    }
+
+    const text =
+      pairs[index].querySelector('.en').innerText
+      .replace(/\s+/g, ' ')
+      .trim();
+
+    const utter =
+      new SpeechSynthesisUtterance(text);
+
+    utter.lang = "en-US";
+    utter.rate = 0.9;
+    utter.pitch = 1.1;
+    utter.volume = 1;
+
+    const voices = speechSynthesis.getVoices();
+
+    const femaleVoice =
+      voices.find(v => v.name.includes("Jenny")) ||
+      voices.find(v => v.name.includes("Aria")) ||
+      voices.find(v => v.name.includes("Zira")) ||
+      voices.find(v => v.name.includes("Samantha")) ||
+      voices.find(v => v.name.includes("Google UK English Female")) ||
+      voices.find(v => v.lang === "en-US");
+
+    if (femaleVoice) {
+      utter.voice = femaleVoice;
+    }
+
+    utter.onend = () => {
+
+      if (!autoReading) return;
+
+      index++;
+
+      setTimeout(() => {
+        readNext();
+      }, 700); // nghỉ 0.7 giây giữa các câu
+
+    };
+
+    speechSynthesis.speak(utter);
+  }
+}
+
+function stopAuto() {
+  autoReading = false;
+  speechSynthesis.cancel();
+}
+
+document.querySelectorAll('.en').forEach(en => {
+
+  const text = en.innerText.trim();
+
+  const icon = document.createElement('i');
+
+  icon.className =
+    'fa-solid fa-volume-high speaker-icon';
+
+  icon.onclick = function(e){
+    e.stopPropagation();
+    speak(text);
+  };
+
+  en.appendChild(icon);
+
+});
+
+speechSynthesis.onvoiceschanged = () => {
+  speechSynthesis.getVoices();
+};
+
+</script>
+
+</body>
+</html>
